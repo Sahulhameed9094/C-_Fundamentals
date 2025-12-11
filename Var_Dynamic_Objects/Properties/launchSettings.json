@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Var_Dynamic_Objects": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ValueType_RefernceType": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
